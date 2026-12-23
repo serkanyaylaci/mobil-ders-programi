@@ -2,7 +2,6 @@
 **Ders:** Mobil Programlama  
 **Konu:** Ekranlar, Dinamik Rotalar, Ortak Bileşenler ve Sekmeli Gezinme  
 **Öğrenci Adı Soyadı:** Serkan Yaylacı  
-**Öğrenci No:** 2410238523  
 **Tarih:** 27 Ekim 2026  
 **Çalışma Ortamı:** Node.js v22, Expo Router v4, React Native 0.86, VS Code, Windows  
 
@@ -22,10 +21,10 @@
 
 | Görev | Proje Klasörü | Süre | Çıktı | Durum |
 | :--- | :--- | :---: | :--- | :---: |
-| **1. Arıza Takip – Yeniden Düzenleme** | `Uygulama1-ArizaTakip_serkan_yaylaci_2410238523` | 45 dk | Liste ve detay arası gezinme, StatusBadge, 404 koruması | **Tamamlandı** |
-| **2. Mini Ürün Kataloğu** | `Uygulama2-MiniUrunKatalogu_serkan_yaylaci_2410238523` | 45 dk | Ürün kartları, detay ekranı, stok kontrolü, tasarım kararı | **Tamamlandı** |
-| **3. Ders Programı – Farklı Senaryo** | `Uygulama3-OgrenciDersProgrami_serkan_yaylaci_2410238523` | 35 dk | Ders listesi, gün filtresi, detay ekranı, kontrollü hata | **Tamamlandı** |
-| **Ek Çalışma. Sekmeli Görev Takip** | `EkCalisma-SekmeliGorevTakip_serkan_yaylaci_2410238523` | 35 dk | Tabs navigasyonu, görev tamamlama checkbox kartları | **Tamamlandı** |
+| **1. Arıza Takip – Yeniden Düzenleme** | `Uygulama1-ArizaTakip_serkan_yaylaci` | 45 dk | Liste ve detay arası gezinme, StatusBadge, 404 koruması | **Tamamlandı** |
+| **2. Mini Ürün Kataloğu** | `Uygulama2-MiniUrunKatalogu_serkan_yaylaci` | 45 dk | Ürün kartları, detay ekranı, stok kontrolü, tasarım kararı | **Tamamlandı** |
+| **3. Ders Programı – Farklı Senaryo** | `Uygulama3-OgrenciDersProgrami_serkan_yaylaci` | 35 dk | Ders listesi, gün filtresi, detay ekranı, kontrollü hata | **Tamamlandı** |
+| **Ek Çalışma. Sekmeli Görev Takip** | `EkCalisma-SekmeliGorevTakip_serkan_yaylaci` | 35 dk | Tabs navigasyonu, görev tamamlama checkbox kartları | **Tamamlandı** |
 | **Test, Hata Düzeltme, Teslim** | `DOLDURULMUS_UYGULAMA_FOYU.md` | 35 dk | Test kayıtları (T1–T7), rapor ve teslim föyü | **Tamamlandı** |
 
 ---

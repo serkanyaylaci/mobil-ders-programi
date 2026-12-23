@@ -1,7 +1,6 @@
 # UYGULAMA 3 | Öğrenci Ders Programı
 
 **Öğrenci Adı Soyadı:** Serkan Yaylacı  
-**Öğrenci Numarası:** 2410238523  
 **Ders:** Mobil Programlama  
 **Konu:** Expo Router Dinamik Ders İnceleme, Gün Filtreleme Mekanizması ve Kart Mimarisi  
 
@@ -94,7 +93,7 @@ Föydeki örnek ders kayıtlarına ek olarak 5 derslik zengin bir müfredat tan�
 
 ```bash
 # Proje dizinine geçin
-cd "c:\Mobil Programlama\Uygulama3-OgrenciDersProgrami_serkan_yaylaci_2410238523"
+cd mobil-ders-programi
 
 # Expo geliştirici sunucusunu başlatın
 npx expo start

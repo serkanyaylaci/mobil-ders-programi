@@ -2,7 +2,7 @@
   "name": "uygulama3-ogrencidersprogrami",
   "version": "1.0.0",
   "description": "Mobil Programlama Hafta 6 Uygulama 3: Öğrenci haftalık ders çizelgesi, CourseCard bileşeni, yatay gün filtreleme ve /ders/[id] dinamik detay sayfası.",
-  "author": "Serkan Yaylacı (2410238523)",
+  "author": "Serkan Yaylacı",
   "keywords": ["react-native", "expo-router", "course-schedule", "student-app", "dynamic-routes"],
   "main": "expo-router/entry",
   "scripts": {
